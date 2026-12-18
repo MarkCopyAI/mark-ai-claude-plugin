@@ -48,10 +48,6 @@ claude --plugin-dir /path/to/mark-ai-claude-plugin
 
 See [markcopy.ai/help](https://markcopy.ai/help).
 
-## Logo
-
-No logo is included yet. Before submitting, add the official Mark AI logo as a square PNG (512 to 2048 px, under 2 MB) at `.claude-plugin/icon.png`.
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
