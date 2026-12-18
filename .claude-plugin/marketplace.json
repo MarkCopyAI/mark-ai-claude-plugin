@@ -1,0 +1,15 @@
+{
+  "name": "mark-ai",
+  "owner": {
+    "name": "Mark AI",
+    "url": "https://markcopy.ai"
+  },
+  "description": "The Mark AI plugin for Claude Code.",
+  "plugins": [
+    {
+      "name": "mark-ai",
+      "source": "./",
+      "description": "Write on-brand content, run content workflows, and check content against your brand guide with Mark AI."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "mark-ai",
+  "displayName": "Mark AI",
+  "version": "0.1.0",
+  "description": "Connects Claude to your Mark AI workspace to write on-brand content, run content workflows, check content against your brand guide, and find your documents.",
+  "author": { "name": "Mark AI", "url": "https://markcopy.ai" },
+  "homepage": "https://markcopy.ai",
+  "documentationUrl": "https://markcopy.ai/help",
+  "supportUrl": "https://markcopy.ai/help",
+  "privacyPolicyUrl": "https://markcopy.ai/privacy",
+  "termsOfServiceUrl": "https://markcopy.ai/terms",
+  "license": "MIT",
+  "keywords": ["content", "brand", "writing", "marketing"]
+}
